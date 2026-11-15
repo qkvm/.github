@@ -11,29 +11,17 @@
 As a self-hosted web app for your team, or as a native app for Windows.</p>
 
 <p>
-  <a href="https://demo.qkvm.com"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-demo-light.png" height="46" alt="Open the live demo"></a>
-  &nbsp;
-  <a href="https://github.com/qkvm/qkvm#run-it">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-dark.png">
-      <img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-light.png" height="46" alt="Install qKVM">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/qkvm/qkvm-desktop/releases/latest">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-desktop-dark.png">
-      <img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-desktop-light.png" height="46" alt="qKVM Desktop for Windows">
-    </picture>
-  </a>
+<a href="https://demo.qkvm.com"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-demo-light.png" height="46" alt="Open the live demo"></a>&nbsp;
+<a href="https://github.com/qkvm/qkvm#run-it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-web-dark.png"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-web-light.png" height="46" alt="Install qKVM Web App"></picture></a>&nbsp;
+<a href="https://github.com/qkvm/qkvm-desktop/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-desktop-dark.png"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-desktop-light.png" height="46" alt="Install qKVM Desktop App"></picture></a>
 </p>
 
 <p>
   <a href="https://qkvm.com"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://demo.qkvm.com"><b>Live demo</b></a> &nbsp;·&nbsp;
   <a href="https://docs.qkvm.com"><b>Documentation</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/qkvm/qkvm"><b>qKVM web app</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/qkvm/qkvm-desktop"><b>qKVM Desktop for Windows</b></a>
+  <a href="https://github.com/qkvm/qkvm"><b>qKVM Web App</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/qkvm/qkvm-desktop"><b>qKVM Desktop App</b></a>
 </p>
 
 <a href="https://demo.qkvm.com">
@@ -55,7 +43,7 @@ one way of working:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>qKVM, the web app</b><br>
+      <b>qKVM Web App</b><br>
       A self-hosted server for you and your team, opened in any browser. It runs on Linux or
       Windows, with pip or Docker. Accounts with three roles, two-factor sign-in, alerts and
       actions on many machines at once.<br><br>
@@ -64,7 +52,7 @@ one way of working:
       <a href="https://demo.qkvm.com"><b>Live demo</b></a>
     </td>
     <td width="50%" valign="top">
-      <b>qKVM Desktop for Windows</b><br>
+      <b>qKVM Desktop App, for Windows</b><br>
       A native program for one PC with Windows 10 (22H2) or Windows 11, x64. Nothing else to
       run: no server, no cloud, no account. Smooth native video, the real keyboard (the Windows
       key and Alt+Tab go to the machine) and several windows across monitors. It can also show a
@@ -75,7 +63,7 @@ one way of working:
   </tr>
 </table>
 
-### The web app
+### The Web App
 
 <table>
   <tr>
@@ -118,7 +106,7 @@ one way of working:
 
 ### Run it
 
-**The web app**, on Linux or Windows:
+**qKVM Web App**, on Linux or Windows:
 
 ```
 pip install qkvm
@@ -134,7 +122,7 @@ docker run -d --name qkvm --restart unless-stopped -p 8787:8787 -v qkvm-data:/da
 The [documentation](https://docs.qkvm.com) has the rest: installing it, using it, keeping it
 running, how it is protected.
 
-**qKVM Desktop**, on Windows 10 (22H2) or Windows 11, x64: download the setup or the ZIP from
+**qKVM Desktop App**, on Windows 10 (22H2) or Windows 11, x64: download the setup or the ZIP from
 the [latest release](https://github.com/qkvm/qkvm-desktop/releases/latest). No administrator
 rights needed. It is a beta and not yet signed with a certificate, so Windows may say it
 protected your PC: choose More info, then Run anyway.
@@ -147,8 +135,8 @@ GL.iNet Comet and Comet X · PiKVM-style KVMs · JetKVM · servers with a manage
 ### Found a security problem?
 
 Please report it privately: the security policy of the
-[web app](https://github.com/qkvm/qkvm/security/policy) or of
-[qKVM Desktop](https://github.com/qkvm/qkvm-desktop/security/policy) says how.
+[Web App](https://github.com/qkvm/qkvm/security/policy) or of
+[Desktop App](https://github.com/qkvm/qkvm-desktop/security/policy) says how.
 
 ---
 
