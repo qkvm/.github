@@ -19,7 +19,7 @@ As a self-hosted web app for your team, or as a native app for Windows.</p>
 <p>
   <a href="https://qkvm.com"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://demo.qkvm.com"><b>Live demo</b></a> &nbsp;·&nbsp;
-  <a href="https://docs.qkvm.com"><b>Documentation</b></a> &nbsp;·&nbsp;
+  <a href="https://qkvm.com/docs/"><b>Documentation</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/qkvm/qkvm"><b>qKVM Web App</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/qkvm/qkvm-desktop"><b>qKVM Desktop App</b></a>
 </p>
@@ -119,7 +119,7 @@ Then open http://127.0.0.1:8787/. Or as a container:
 docker run -d --name qkvm --restart unless-stopped -p 8787:8787 -v qkvm-data:/data qkvm/qkvm
 ```
 
-The [documentation](https://docs.qkvm.com) has the rest: installing it, using it, keeping it
+The [documentation](https://qkvm.com/docs/web) has the rest: installing it, using it, keeping it
 running, how it is protected.
 
 **qKVM Desktop App**, on Windows 10 (22H2) or Windows 11, x64: download the setup or the ZIP from
