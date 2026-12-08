@@ -11,16 +11,16 @@
 As a self-hosted web app for your team, or as a native app for Windows.</p>
 
 <p>
-<a href="https://demo.qkvm.com"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-demo-light.png" height="46" alt="Open the live demo"></a>&nbsp;
-<a href="https://github.com/qkvm/qkvm#run-it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-web-dark.png"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-web-light.png" height="46" alt="Install qKVM Web App"></picture></a>&nbsp;
+<a href="https://demo.qkvm.com"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-demo-light.png" height="46" alt="Open the live demo"></a>
+<a href="https://github.com/qkvm/qkvm#run-it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-web-dark.png"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-web-light.png" height="46" alt="Install qKVM Web App"></picture></a>
 <a href="https://github.com/qkvm/qkvm-desktop/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-desktop-dark.png"><img src="https://raw.githubusercontent.com/qkvm/.github/main/profile/button-install-desktop-light.png" height="46" alt="Install qKVM Desktop App"></picture></a>
 </p>
 
 <p>
-  <a href="https://qkvm.com"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://demo.qkvm.com"><b>Live demo</b></a> &nbsp;·&nbsp;
-  <a href="https://qkvm.com/docs/"><b>Documentation</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/qkvm/qkvm"><b>qKVM Web App</b></a> &nbsp;·&nbsp;
+  <a href="https://qkvm.com"><b>Website</b></a> ·
+  <a href="https://demo.qkvm.com"><b>Live demo</b></a> ·
+  <a href="https://qkvm.com/docs/"><b>Documentation</b></a> ·
+  <a href="https://github.com/qkvm/qkvm"><b>qKVM Web App</b></a> ·
   <a href="https://github.com/qkvm/qkvm-desktop"><b>qKVM Desktop App</b></a>
 </p>
 
@@ -47,8 +47,8 @@ one way of working:
       A self-hosted server for you and your team, opened in any browser. It runs on Linux or
       Windows, with pip or Docker. Accounts with three roles, two-factor sign-in, alerts and
       actions on many machines at once.<br><br>
-      <a href="https://github.com/qkvm/qkvm"><b>Source</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/qkvm/qkvm/releases/latest"><b>Latest release</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/qkvm/qkvm"><b>Source</b></a> ·
+      <a href="https://github.com/qkvm/qkvm/releases/latest"><b>Latest release</b></a> ·
       <a href="https://demo.qkvm.com"><b>Live demo</b></a>
     </td>
     <td width="50%" valign="top">
@@ -57,7 +57,7 @@ one way of working:
       run: no server, no cloud, no account. Smooth native video, the real keyboard (the Windows
       key and Alt+Tab go to the machine) and several windows across monitors. It can also show a
       qKVM server's wall beside its own.<br><br>
-      <a href="https://github.com/qkvm/qkvm-desktop/releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/qkvm/qkvm-desktop/releases/latest"><b>Download for Windows</b></a> ·
       <a href="https://github.com/qkvm/qkvm-desktop"><b>Source</b></a>
     </td>
   </tr>
